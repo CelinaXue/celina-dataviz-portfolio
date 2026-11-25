@@ -32,11 +32,11 @@ The second chart shows cancellation rates by departure window. Evening departure
 
 ### 2. By connection airport
 
-I then zoom in on Atlanta and Denver, the two connection airports in the opening scenario. Their morning delay rates were both around 9%, but the evening rates were **17.3% for Atlanta** and **39.9% for Denver**. The grouped bars let readers compare departure windows within each route using the same scale.
+Morning flights from Pittsburgh arrived at least 15 minutes late about 9% of the time on both routes. The evening rates were farther apart. **17.3%** of evening flights to Atlanta arrived late, compared with **39.9%** of evening flights to Denver.
 
 <iframe
   src="https://public.tableau.com/views/Before_You_Book_PIT_2025_twbx/ArrivalDelaybyRoute?:embed=yes&amp;:showVizHome=no&amp;:tabs=no"
-  title="Arrival delays of 15 minutes or more by departure window for Pittsburgh flights to Atlanta, Denver, and Orlando in 2025"
+  title="Share of Pittsburgh flights to Atlanta and Denver arriving at least 15 minutes late, by departure window in 2025"
   width="100%"
   height="600"
   style="display: block; border: 0;"
