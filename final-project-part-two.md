@@ -62,6 +62,40 @@ For travelers with tight connections, the length of a delay matters. I added a c
 
 The story returns to the two itineraries from the opening. If the fares and layovers are similar, I would look at the morning option first, especially when connecting through Denver. The checklist asks readers to compare the departure window, the time available to reach their next gate, and the cancellation history. The data describes the first flight. Whether a passenger makes a connection also depends on the itinerary.
 
+
+### Additional Part II drafts: Comparing airlines
+
+I explored one more booking question. If two flights leave Pittsburgh around the same time, does the airline matter? I made two draft charts comparing Delta and Southwest on flights to Atlanta (ATL) and Denver (DEN) in 2025. Both charts group flights by departure window and combine the two destinations.
+
+#### Arrival delays by airline
+
+The morning delay rates were similar. **9.6% of Delta flights** and **9.8% of Southwest flights** arrived at least 15 minutes late. The evening gap was wider, at **17.5% for Delta** and **39.4% for Southwest**.
+
+<iframe
+  src="https://public.tableau.com/views/Before_You_Book_PIT_2025_twbx/AirlineArrivalDelayComparison?:embed=yes&amp;:showVizHome=no&amp;:tabs=no"
+  title="Share of Delta and Southwest flights arriving at least 15 minutes late, by departure window, for Pittsburgh flights to Atlanta and Denver combined in 2025"
+  width="100%"
+  height="600"
+  style="display: block; border: 0;"
+  loading="lazy">
+</iframe>
+
+#### Cancellations by airline
+
+The evening comparison changed when I looked at cancellations. Delta canceled **3.0%** of its scheduled evening flights across the two routes, compared with **0.4%** for Southwest.
+
+<iframe
+  src="https://public.tableau.com/views/Before_You_Book_PIT_2025_twbx/AirlineCancellationComparisonDLWN?:embed=yes&amp;:showVizHome=no&amp;:tabs=no"
+  title="Share of scheduled Delta and Southwest flights canceled, by departure window, for Pittsburgh flights to Atlanta and Denver combined in 2025"
+  width="100%"
+  height="600"
+  style="display: block; border: 0;"
+  loading="lazy">
+</iframe>
+
+These drafts helped me see a limitation. Evening flights to Denver had a higher delay rate than evening flights to Atlanta. Combining the routes makes it hard to tell how much of the airline gap comes from the destinations each airline served.
+
+
 ## User research
 
 ### Target audience
