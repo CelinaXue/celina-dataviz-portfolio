@@ -86,7 +86,7 @@ The evening comparison changed when I looked at cancellations. Delta canceled **
 
 <iframe
   src="https://public.tableau.com/views/Before_You_Book_PIT_2025_twbx/AirlineCancellationComparisonDLWN?:embed=yes&amp;:showVizHome=no&amp;:tabs=no"
-  title="Share of scheduled Delta and Southwest flights canceled, by departure window, for Pittsburgh flights to Atlanta and Denver combined in 2025"
+  title="Delta and Southwest cancellation rates by departure time for flights from Pittsburgh to Atlanta and Denver combined in 2025"
   width="100%"
   height="600"
   style="display: block; border: 0;"
