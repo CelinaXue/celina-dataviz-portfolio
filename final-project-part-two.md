@@ -86,20 +86,18 @@ My goals were to see whether readers understood the delay and cancellation measu
 
 ### Interview findings
 
-I summarized feedback from two graduate students using anonymous participant labels. The entries below are paraphrases from my interview notes.
+I interviewed three graduate students about the draft. The table summarizes their feedback by topic. A dash means my notes contain no feedback on that topic.
 
-| Topic | Interview 1 · Graduate student | Interview 2 · Graduate student | Interview 3 · Pending |
+| Topic | Interview 1 · Graduate student | Interview 2 · Graduate student | Interview 3 · Graduate student with an engineering background |
 |---|---|---|---|
-| Arrival delay threshold | — | The “15+ minutes” threshold blended into the subtitle and was easy to miss. | Pending |
-| Departure-time comparison | Suggested highlighting evening departures so readers could spot them faster. | Suggested adding an average reference line to make the comparison easier to interpret. | Pending |
-| Monthly chart | Found the colors hard to distinguish and suggested separating or highlighting morning and evening. | Suggested highlighting one line and questioned whether the chart repeated information shown elsewhere. | Pending |
-| Airline comparison | Wanted to see which airline had the lowest delay rate for morning flights. | Suggested including familiar carriers such as American, Delta, Southwest, and United. | Pending |
-| Delays and cancellations | Suggested showing delays and cancellations in separate charts. | — | Pending |
-| Booking scenario | Suggested using Christmas travel as a concrete example and ending with a booking recommendation. | — | Pending |
+| Reading the charts | Suggested highlighting evening departures so they would stand out. | Found the “15+ minutes” threshold easy to miss and suggested adding an average reference line to the route chart. | Found Denver quickly but had to guess which bar included a 6 p.m. flight. Suggested labeling each departure window with its exact hours. |
+| Delays and cancellations | Suggested showing delays and cancellations in separate charts. | — | Understood 19.4% as roughly one in five evening flights to Denver arriving at least an hour late. To judge the risk for their own trip, they would also check when their next flight starts boarding. |
+| Airline comparison | Wanted to know which airline had the lowest delay rate for morning flights. | Suggested including familiar airlines such as American, Delta, Southwest, and United. | Asked whether the story could compare more airlines. |
+| Monthly comparison | Found the colors hard to tell apart and suggested highlighting morning and evening flights. | Suggested highlighting one line and questioned whether the monthly chart repeated an earlier finding. | — |
+| Titles and chart types | — | — | Noticed that the chart titles were all questions and that every chart used bars. Asked whether the story could use a wider range of chart types. |
+| Booking example | Suggested using a Christmas trip as an example and ending with a booking recommendation. | — | Wanted a more specific example showing how to use the findings when choosing a flight. |
 
-Both participants wanted the monthly chart to have a clearer focus. One suggested making morning and evening easier to distinguish, while the other questioned whether the chart added enough to the story. Their feedback on the airline comparison led me to look for familiar carriers that readers could compare on the same route and within the same departure window.
-
-In the third interview, I plan to test whether readers can match a flight to its departure window, explain what the 60+ minute delay rate measures, and use the charts to choose between flights with different layover lengths.
+All three participants raised questions about airline choice. The third interview also showed where the story could better support a booking decision. The reader understood the one-in-five figure but still needed two details to apply it to a trip: which departure window included 6 p.m. and how much time remained before the connecting flight began boarding.
 
 ## Identified changes for Part III
 
