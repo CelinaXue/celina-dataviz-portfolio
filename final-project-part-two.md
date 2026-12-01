@@ -73,7 +73,7 @@ The morning delay rates were similar. **9.6% of Delta flights** and **9.8% of So
 
 <iframe
   src="https://public.tableau.com/views/Before_You_Book_PIT_2025_twbx/AirlineArrivalDelayComparison?:embed=yes&amp;:showVizHome=no&amp;:tabs=no"
-  title="Share of Delta and Southwest flights arriving at least 15 minutes late, by departure window, for Pittsburgh flights to Atlanta and Denver combined in 2025"
+  title="Delta and Southwest arrival delay rates by departure time for flights from Pittsburgh to Atlanta and Denver combined in 2025"
   width="100%"
   height="600"
   style="display: block; border: 0;"
