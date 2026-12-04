@@ -6,8 +6,6 @@ This portfolio brings together my work from *Telling Stories with Data* at Carne
 
 ## About Me
 
-## About Me
-
 I’m a first-year student in the Master of Information Systems Management program at Carnegie Mellon University. I graduated from McGill University, where I studied Information Technology Management and General Management in the Bachelor of Commerce program, with a concentration in Operations Management.
 
 I’m interested in using data visualization to explain patterns and help people make decisions.
