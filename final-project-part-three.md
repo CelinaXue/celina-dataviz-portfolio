@@ -7,7 +7,7 @@
 *Before You Book* looks at how departure time, connection airport, and airline affect the reliability of the first flight on a trip from Pittsburgh. The story opens with two itineraries with similar prices and layovers. One leaves at 8 a.m. and the other at 6 p.m. Using 2025 domestic flight records, I show what travelers can check before booking either option.
 
 - [Read the final story on Shorthand](https://carnegiemellon.shorthandstories.com/when-should-we-fly-out-of-pitts/index.html)
-- [View the GitHub repository](https://github.com/CelinaXue/celina-dataviz-portfolio)
+
 
 ## Changes made since Part II
 
